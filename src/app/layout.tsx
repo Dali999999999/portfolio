@@ -23,14 +23,23 @@ const jetbrainsMono = JetBrains_Mono({
   display: "swap",
 });
 
+const SITE_URL = "https://dalini-gbaguidi.vercel.app";
+
 export const metadata: Metadata = {
-  title: "Dalini GBAGUIDI | Ingénieur Logiciel : Web, Mobile & Systèmes",
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: "Dalini GBAGUIDI | Ingénieur Logiciel : Web, Mobile & Systèmes",
+    template: "%s | Dalini GBAGUIDI",
+  },
   description:
     "Portfolio de Dalini GBAGUIDI, ingénieur logiciel basé à Cotonou (Bénin). Développement web (React, Next.js, TypeScript), applications multiplateformes (Flutter), API REST et systèmes (C/C++).",
   keywords: [
     "Dalini GBAGUIDI",
+    "Amen Dalini GBAGUIDI",
     "Ingénieur Logiciel",
     "Software Engineer",
+    "Développeur Cotonou",
+    "Développeur Bénin",
     "React",
     "Next.js",
     "TypeScript",
@@ -38,21 +47,40 @@ export const metadata: Metadata = {
     "Flutter",
     "API REST",
     "C++",
-    "Cotonou",
-    "Bénin",
     "Portfolio",
   ],
   authors: [{ name: "Dalini GBAGUIDI", url: "https://github.com/Dali999999999" }],
+  creator: "Dalini GBAGUIDI",
+  category: "technology",
+  alternates: {
+    canonical: "/",
+  },
   openGraph: {
+    type: "website",
+    url: SITE_URL,
+    siteName: "Dalini GBAGUIDI",
     title: "Dalini GBAGUIDI | Ingénieur Logiciel",
     description:
       "Du web moderne aux applications multiplateformes, API REST et modules système (C/C++).",
-    type: "website",
     locale: "fr_FR",
+    alternateLocale: ["en_US"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Dalini GBAGUIDI | Ingénieur Logiciel",
+    description:
+      "Portfolio d'ingénierie logicielle : React, Next.js, TypeScript, Flutter, API REST et C/C++.",
   },
   robots: {
     index: true,
     follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
   },
 };
 
